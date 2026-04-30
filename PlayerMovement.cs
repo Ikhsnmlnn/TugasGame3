@@ -9,6 +9,9 @@ public class PlayerMovement : MonoBehaviour
         float h = Input.GetAxis("Horizontal");
         float v = Input.GetAxis("Vertical");
 
+        // 🔍 TAMPILKAN INPUT
+        Debug.Log("Horizontal: " + h + " | Vertical: " + v);
+
         Vector3 arah = new Vector3(h, v, 0);
 
         // Gerak
